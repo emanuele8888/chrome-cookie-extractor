@@ -1,0 +1,13 @@
+# Sessione estratta - NON condividere MAI
+amazon_cookies.json
+amazon_cookies.txt
+
+# Backup del database dei cookie di Chrome
+*.backup-*
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
