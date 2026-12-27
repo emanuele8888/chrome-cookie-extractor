@@ -41,6 +41,8 @@ python3 estrai_cookie_amazon.py
 
 This produces `amazon_cookies.json`. Transfer it to the other Mac (AirDrop, etc.).
 
+![Output of the extractor](assets/terminal-extract.png)
+
 ### 2. On the target Mac
 
 ```bash
@@ -48,7 +50,11 @@ python3 importa_cookie_amazon.py
 ```
 
 This quits Chrome, backs up the cookie database, injects the cookies, then you
-reopen Chrome and visit Amazon. Useful options:
+reopen Chrome and visit Amazon.
+
+![Output of the importer](assets/terminal-import.png)
+
+Useful options:
 
 ```bash
 python3 importa_cookie_amazon.py --dry-run                      # preview only
@@ -57,6 +63,8 @@ python3 importa_cookie_amazon.py --self-test                   # verify the ciph
 ```
 
 ## Encryption details (for the curious)
+
+![Encryption / decryption flow](assets/encryption-flow.png)
 
 | Part        | Value                                                        |
 |-------------|--------------------------------------------------------------|
