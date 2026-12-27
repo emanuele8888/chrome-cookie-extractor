@@ -29,7 +29,7 @@ No third-party libraries are used: only the Python standard library and Apple's
 - Python 3 (any 3.x)
 - Google Chrome
 - Access to your login Keychain (macOS will prompt you to allow `security`
-  to read the `"Chrome Safe Storage"` item)
+  to read the `"Chrome Safe Storage"` item).
 
 ## Usage
 
