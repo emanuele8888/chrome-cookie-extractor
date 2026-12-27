@@ -74,6 +74,10 @@ python3 importa_cookie_amazon.py --self-test                   # verify the ciph
 - This is a session-migration utility for your own devices. Do not use it on
   accounts or machines that are not yours.
 
+## Author
+
+[Emanuele Migliazzo](https://github.com/emanuele8888)
+
 ## License
 
 MIT
